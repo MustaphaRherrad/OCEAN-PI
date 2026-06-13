@@ -1,0 +1,29 @@
+# --- Fichiers temporaires et caches Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.bak
+*.pstat
+*.ipdb
+
+# --- Environnements virtuels (si jamais tu en crées un localement) ---
+.venv/
+venv/
+ENV/
+env/
+
+# --- Caches de frameworks et outils d'analyse ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Fichiers système et configuration d'éditeur ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Données massives ou temporaires (Optionnel) ---
+# Si tu génères des fichiers de données très lourds dans /data que tu ne veux pas push sur Git
+# data/*.txt
+# data/*.csv
