@@ -24,6 +24,10 @@ env/
 Thumbs.db
 
 # --- Données massives ou temporaires (Optionnel) ---
-# Si tu génères des fichiers de données très lourds dans /data que tu ne veux pas push sur Git
-# data/*.txt
-# data/*.csv
+# Si on génère des fichiers de données très lourds dans /data qu'on ne veut pas push sur Git
+data/*.txt
+data/*.csv
+
+# Fichiers Pi (trop volumineux pour GitHub)
+pi_*.txt
+pi_decimales.txt
