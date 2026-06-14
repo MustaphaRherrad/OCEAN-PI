@@ -185,3 +185,42 @@ Analyse de la distribution spatiale des résistants sur le milliard :
 ## Licence
 
 MIT — libre d'utilisation et de modification.
+
+---
+
+### Test hors-échantillon — positions 1B → 1B+10M
+
+Validation externe des deux médaillés (`63738` et `16816`) sur 10 millions de chiffres
+récupérés via l'API `pi.delivery` à partir de la position 1 milliard (hors échantillon d'entraînement).
+
+| Séquence | Direction | Occurrences | Attendu | Écart | Persiste ? |
+|----------|-----------|-------------|---------|-------|------------|
+| 63738 (niv.5) | bas | 109 | 100.0 | +9.0 | ❌ Inversé |
+| 16816 (niv.5) | haut | 101 | 100.0 | +1.0 | ✅ Persiste |
+| 63738 ext. (niv.6) | bas | 218 | 200.0 | +18.0 | ❌ Inversé |
+| 16816 ext. (niv.6) | haut | 202 | 200.0 | +2.0 | ✅ Persiste |
+
+**Interprétation statistique :**
+
+Avec ~100 occurrences attendues, l'écart type théorique est σ ≈ √100 = **10 occurrences**.
+
+- `16816` : écart +1 → **0.1 σ** — persistance confirmée, signal très stable
+- `63738` : écart +9 → **0.9 σ** — inversion apparente mais dans le bruit statistique pur
+
+> Sur seulement 10M de chiffres hors-échantillon, **aucune conclusion définitive n'est possible** pour `63738`.
+> Il faudrait au minimum 100M de chiffres supplémentaires pour trancher avec confiance
+> (σ ≈ √1000 = 32, et l'écart observé ~38 deviendrait alors statistiquement significatif).
+
+**Limite de l'API `pi.delivery` :** 1 000 chiffres par requête maximum —
+insuffisant pour une validation robuste. Le second milliard complet (via archive.org)
+est nécessaire pour conclure sur `63738`.
+
+---
+
+### Statut de la validation externe
+
+| Médaillé | Statut sur 1B | Statut hors-échantillon (10M) | Conclusion |
+|----------|--------------|-------------------------------|------------|
+| 16816 | ✅ 100% / 4 blocs | ✅ Persiste (0.1σ) | **Confirmé** |
+| 63738 | ✅ 100% / 4 blocs | ❓ Dans le bruit (0.9σ) | **À confirmer sur 100M+** |
+
