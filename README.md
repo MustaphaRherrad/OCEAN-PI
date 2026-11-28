@@ -193,6 +193,31 @@ différentes longueurs maximales. Leur structure a été validée, mais les rés
 sur un milliard de décimales n'ont pas été recalculés lors de la préparation Git ;
 leur reproduction exige de restaurer séparément la source locale de π.
 
+## Outils d'acquisition et de contrôle
+
+Les fichiers de décimales et archives ZIP restent locaux et sont ignorés par Git.
+Les utilitaires suivants permettent de reprendre un téléchargement limité, extraire
+une tranche depuis une archive locale et contrôler ponctuellement les données :
+
+```bash
+# Bloc hors échantillon de 10 millions de décimales via Pi Delivery
+python scripts/download_pi_external_10M.py
+
+# Extraction du second milliard depuis data/pi_dec_1t_01.zip
+python scripts/extract_second_billion_from_zip.py
+
+# Lecture à un rang décimal précis
+python scripts/get_pi_digits_at_position.py 1000000001 --n 20
+
+# Recherche en streaming de suites de 5 à 19 chiffres
+python scripts/search_pi_sequences.py 63738 16816 --file pi_decimales.txt
+```
+
+Les fonctions de nettoyage, lecture et extraction ont été testées sur de petits
+corpus synthétiques. Les téléchargements réseau et l'extraction de l'archive
+complète n'ont pas été réexécutés pendant la préparation Git ; vérifier la source,
+la licence, l'espace disque et la taille finale avant une exécution longue.
+
 ---
 
 ## Références

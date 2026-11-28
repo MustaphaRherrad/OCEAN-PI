@@ -28,6 +28,7 @@ Thumbs.db
 data/*.txt
 data/*.csv
 data/*.npy
+*.zip
 
 # Fichiers Pi (trop volumineux pour GitHub)
 pi_*.txt
