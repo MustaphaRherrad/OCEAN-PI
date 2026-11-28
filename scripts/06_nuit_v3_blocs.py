@@ -1,6 +1,8 @@
 """
 🌊 OCEAN PI - Étape 06 V3 : Résistance par 4 blocs indépendants
 =================================================================
+Auteur      : Mustapha Rherrad
+Date        : 2026
 Objectif : vérifier si les résistants BAS/HAUT repérés sur 1 milliard
 persistent dans 4 blocs séparés et égaux de 250 millions de décimales.
 

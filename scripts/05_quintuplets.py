@@ -178,7 +178,7 @@ ax2.set_xlabel("Frequence (%)")
 ax2.set_ylabel("Nombre de quintuplets")
 ax2.legend(fontsize=8)
 
-# ── Graphe 3 : Comparaison hiérarchique des résistants
+# ─ Graphe 3 : Comparaison hiérarchique des résistants
 ax3 = fig.add_subplot(gs[1, 1])
 
 niveaux = ["Triplets\n(100M)", "Quadruplets\n(100M)", "Quintuplets\n(100M)"]
