@@ -242,6 +242,29 @@ exacts n'avaient pas été consignés ; ils n'ont donc pas été reproduits bit 
 lors de la préparation Git. Ces images sont exploratoires et ne constituent pas
 une preuve statistique.
 
+## Septuplets et validation sur le second milliard
+
+Le script `scripts/07_septuplets.py` étend le comptage au niveau 7 sur le premier
+milliard. Son tableau brut contient dix millions de compteurs et produit un fichier
+`data/ocean_pi_07_septuplets_counts.npy` d'environ 40 Mo, volontairement ignoré
+par Git. Les synthèses CSV générées sous `data/` restent également locales.
+
+```bash
+.venv/bin/python scripts/07_septuplets.py
+```
+
+Après restauration séparée du second milliard dans
+`data/pi_decimales_1B_2B_from_archive.txt`, le contrôle des racines étudiées se
+lance ainsi :
+
+```bash
+.venv/bin/python scripts/test_medalists_second_billion.py
+```
+
+Les fonctions de comptage, de distribution et de calcul des extensions ont été
+testées sur de petits corpus synthétiques. Les exécutions complètes sur un milliard
+de fenêtres n'ont pas été relancées pendant la préparation Git.
+
 ---
 
 ## Références
