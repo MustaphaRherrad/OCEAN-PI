@@ -171,6 +171,28 @@ Analyse de la distribution spatiale des résistants sur le milliard :
 - Comparaison des résistants de π avec ceux de e, √2, φ
 - Test statistique formel (chi-carré) de la persistance hiérarchique
 
+## Exploration complémentaire — coïncidences positionnelles
+
+Le script `pi_self_position_coincidences.py` recherche les positions `p` pour
+lesquelles les chiffres de π à partir du rang `p` commencent par l'écriture
+décimale de `p`. La convention est : rang 1 = première décimale après la virgule.
+Cette exploration descriptive ne constitue pas une preuve d'anomalie ou de
+non-normalité.
+
+Exemple reproductible avec le fichier local ignoré `pi_decimales.txt` :
+
+```bash
+python pi_self_position_coincidences.py \
+  --input pi_decimales.txt \
+  --max-length 9 \
+  --output resultats_coincidences_9.csv
+```
+
+Les fichiers `resultats_coincidences*.csv` conservent plusieurs relevés jusqu'à
+différentes longueurs maximales. Leur structure a été validée, mais les résultats
+sur un milliard de décimales n'ont pas été recalculés lors de la préparation Git ;
+leur reproduction exige de restaurer séparément la source locale de π.
+
 ---
 
 ## Références
