@@ -265,6 +265,13 @@ Les fonctions de comptage, de distribution et de calcul des extensions ont été
 testées sur de petits corpus synthétiques. Les exécutions complètes sur un milliard
 de fenêtres n'ont pas été relancées pendant la préparation Git.
 
+## Manuscrits
+
+Les versions longue et condensée de l'étude sont conservées dans [`paper/`](paper/README.md).
+Elles ont le statut de manuscrits exploratoires non évalués par les pairs. Les
+affirmations de nouveauté et les conclusions statistiques doivent être reproduites,
+révisées et relues indépendamment avant toute soumission scientifique.
+
 ---
 
 ## Références

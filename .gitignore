@@ -35,6 +35,7 @@ pi_*.txt
 pi_decimales.txt
 
 # Mes brouillons de code (optionnel)
+draft/
 drafts/
 
 # Références locales interdites de publication
