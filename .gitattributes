@@ -1,0 +1,13 @@
+# Textes versionnés avec fins de ligne stables sous WSL et Windows
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+
+# Artefacts binaires
+*.png binary
+*.npy binary
+*.zip binary
