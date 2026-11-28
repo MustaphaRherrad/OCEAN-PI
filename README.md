@@ -220,6 +220,28 @@ corpus synthétiques. Les téléchargements réseau et l'extraction de l'archive
 complète n'ont pas été réexécutés pendant la préparation Git ; vérifier la source,
 la licence, l'espace disque et la taille finale avant une exécution longue.
 
+## Visualisations expérimentales
+
+Trois générateurs produisent des cartes PNG à partir d'un fichier local de
+décimales : spirale carrée, paires impaires sur parcours d'Ulam et paires premières.
+
+```bash
+.venv/bin/python pi_spiral_fractal.py \
+  --input pi_decimales.txt --digits 1000000 --output pi_spiral_1M.png
+
+.venv/bin/python pi_ulam_pairs_odds.py \
+  --input pi_decimales.txt --pairs 500000 --output pi_pairs_odds.png
+
+.venv/bin/python pi_ulam_pairs_primes.py \
+  --input pi_decimales.txt --pairs 500000 --output pi_pairs_primes.png
+```
+
+Les générateurs ont été exécutés avec succès sur un corpus synthétique. Les sept
+PNG historiques versionnés sont structurellement valides, mais leurs paramètres
+exacts n'avaient pas été consignés ; ils n'ont donc pas été reproduits bit à bit
+lors de la préparation Git. Ces images sont exploratoires et ne constituent pas
+une preuve statistique.
+
 ---
 
 ## Références
