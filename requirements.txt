@@ -1,0 +1,7 @@
+matplotlib
+mpmath
+numpy
+pandas
+Pillow
+requests
+scipy
