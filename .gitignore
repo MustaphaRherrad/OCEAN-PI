@@ -40,3 +40,12 @@ drafts/
 
 # Références locales interdites de publication
 submissions/
+
+# Prototypes locaux d'acquisition à revoir avant publication
+/extraire_2B_depuis_zip.py
+/telecharger_et_extraire.bat
+/telecharger_pi_2B.py
+/scripts/download_pi_global_2B_api.py
+/scripts/inspect_zip.py
+/scripts/stream_direct_archive.py
+/scripts/stream_zip_archive.py
